@@ -15,6 +15,7 @@
 body {
   font-family: "Barlow", sans-serif;
   color: var(--dark);
+  background-color: var(--beige);
 }
 
 img {
@@ -29,4 +30,241 @@ a {
 
 ul {
   list-style: none;
+}
+.hero {
+  position: relative;
+  aspect-ratio: 1920 / 1080;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.hero-banner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+.hero-banner {
+  z-index: 0;
+}
+
+.hero-logo, .hero p, .hero h1, .hero .btn {
+  position: relative;
+  z-index: 1;
+}
+.hero-logo {
+  width: 363px;
+  height:auto;
+  margin-top: 56px;
+}
+.hero p {
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 44.27px;
+  color: var(--yellow);
+  margin-top: 53px;
+}
+.hero h1 {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 300;
+  font-size: 86px;
+  line-height: 92px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  margin-top: -11px;
+}
+.hero .btn {
+  display: inline-block;
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 56px;
+  text-transform: uppercase;
+  color: var(--dark);
+  background-color: var(--yellow);
+  width: 193px;
+  height: 56px;
+  margin-top: 13px;
+  border-radius: 50px;
+}
+.category-nav {
+  background-color: white;
+  padding: 26px 0;
+}
+.category-nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 52px;
+}
+.category-nav li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 32.4px;
+  color: var(--dark);
+}
+.category-nav img {
+  width: 42px;
+  height: 42px;
+}
+.promo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 11px;
+  max-width: 1072px;
+  height: 449px;
+  margin: 68px auto 0;
+}
+.promo-card-red {
+  grid-row: 1 / 3;
+  padding: 42px 0 0 39px;
+  text-align: left;
+}
+.promo-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  color: white;
+}
+.promo-card img {
+  position:absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.promo-card h2, .promo-card p, .promo-card .btn {
+  position: relative;
+  z-index: 1;
+}
+.promo-card-red h2 {
+  font-family: "Quattrocento", serif;
+  font-weight: 700;
+  font-size: 68px;
+  line-height: 72px;
+}
+.promo-card-red p {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 26.76px;
+  margin-top: 6px;
+}
+.promo-card .btn {
+  display: inline-block;
+  width: 138px;
+  height: 48px;
+  margin-top: 25px;
+  border-radius: 50px;
+  background-color: white;
+  color:#CE2829;
+  text-align: center;
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 48px;
+}
+.promo-card-black .btn {
+  margin-top: 29px;
+}
+.promo-card-black {
+  padding: 28px 0 0 32px;
+  text-align: left;
+}
+.promo-card-black h2 {
+  font-family: "Barlow", sans-serif;;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 44.27px;
+}
+.promo-card-kurye {
+  padding: 30px 0 0 32px;
+  text-align: left;
+}
+.promo-card-kurye .btn {
+  margin-top: 24px;
+}
+.promo-card-kurye h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 44.27px;
+  color: black;
+}
+.promo-card-kurye .red-light {
+  color: var(--red);
+}
+.menu {
+  text-align:center;
+  margin-top: 64px;
+}
+.menu p {
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 44.27px;
+  color: var(--red);
+}
+.menu h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 42px;
+  line-height: 56.2px;
+  color: var(--dark);
+  margin-top: 8px;
+}
+.menu-filters {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  max-width: 1072px;
+  margin: 17px auto 0;
+}
+.menu-filters button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 50px;
+  background-color: white;
+  color: var(--dark);
+  border: none;
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 32.4px;
+}
+.menu-filters img {
+  width: 42px;
+  height: 42px;
+}
+.menu-filters .active {
+  background-color: var(--dark);
+  color: white;
+}
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  max-width: 1068px;
+  margin: 33px auto 0;
+}
+.product-card {
+  background-color: white;
+  border-radius: 10px;
+  text-align: left;
 }
